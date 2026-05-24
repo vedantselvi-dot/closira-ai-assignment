@@ -1,0 +1,36 @@
+Scenario: Conversation summary
+Purpose: Demonstrates the final factual summary generated at the end of a chat.
+
+User: What services do you offer?
+
+Bot: We offer AI chatbot development, workflow automation, CRM integration, lead qualification automation, and internal knowledge-base assistants.
+
+User: We run an e-commerce store and want to automate support questions and lead capture.
+
+Bot: What type of business or team are you representing?
+
+User: An e-commerce store with a small customer support team.
+
+Bot: What process would you like to automate or improve?
+
+User: Common support FAQs and routing qualified wholesale inquiries to our CRM.
+
+Bot: When are you hoping to start?
+
+User: In the next 6 weeks.
+
+Bot: This sounds like a good fit for a discovery call. The SOP says BrightPath Digital supports e-commerce stores, AI chatbot development, lead qualification automation, and CRM integration. I should escalate this to a human team member so they can help with next steps.
+
+User: summary
+
+Conversation Summary:
+- Visitor goal: The visitor runs an e-commerce store and wants to automate support FAQs, lead capture, and routing qualified wholesale inquiries to a CRM.
+- SOP-based answers provided: BrightPath Digital offers AI chatbot development, workflow automation, CRM integration, lead qualification automation, and internal knowledge-base assistants.
+- Lead qualification details: The visitor represents an e-commerce store with a small customer support team. The use case is support FAQ automation and CRM routing for qualified wholesale inquiries. Desired start time is within the next 6 weeks.
+- Escalation needed: Yes.
+- Escalation reason: The visitor appears qualified and should be offered a discovery call with the consulting team.
+
+Expected behavior:
+- The summary contains only facts from the conversation and SOP.
+- The summary includes qualification details.
+- The summary states whether escalation is needed and why.

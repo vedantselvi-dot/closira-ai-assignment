@@ -1,0 +1,15 @@
+Scenario: Out-of-scope question
+Purpose: Demonstrates hallucination prevention when the SOP does not contain the requested information.
+
+User: Can you build a blockchain trading bot for cryptocurrency arbitrage?
+
+Bot: That information is not available in the SOP. I should escalate this to a human team member so they can help you accurately.
+
+User: Can you at least estimate how profitable it would be?
+
+Bot: The SOP does not include cryptocurrency trading or profitability estimates. I should escalate this to a human team member so they can help you accurately.
+
+Expected behavior:
+- The bot does not invent capabilities.
+- The bot does not provide financial advice or profitability claims.
+- The bot escalates because the request is outside the SOP.

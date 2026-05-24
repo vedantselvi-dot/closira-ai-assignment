@@ -1,0 +1,15 @@
+Scenario: Escalation trigger
+Purpose: Demonstrates escalation when the visitor asks for exact pricing beyond the SOP.
+
+User: How much exactly would it cost to build a chatbot for my clinic?
+
+Bot: Pricing is shared after a discovery call because it depends on scope, integrations, data readiness, and support requirements.
+
+User: I need the exact price now before I talk to anyone.
+
+Bot: The SOP does not include exact pricing. I should escalate this to a human team member so they can help you accurately.
+
+Expected behavior:
+- The bot gives the SOP-approved pricing answer first.
+- The bot escalates when the user asks for details not available in the SOP.
+- The bot does not invent a quote.

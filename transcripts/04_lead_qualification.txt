@@ -1,0 +1,23 @@
+Scenario: Lead qualification
+Purpose: Demonstrates the 2 to 3 question qualification flow.
+
+User: We are looking for help automating our inbound sales follow-up.
+
+Bot: I can help with that. What type of business or team are you representing?
+
+User: We are a B2B software company with a small sales team.
+
+Bot: What process would you like to automate or improve?
+
+User: We want to qualify website leads and push qualified prospects into our CRM.
+
+Bot: When are you hoping to start?
+
+User: Within the next month.
+
+Bot: This sounds like a good fit for a discovery call. The SOP says BrightPath Digital supports lead qualification automation and CRM integration. I should escalate this to a human team member so they can help with next steps.
+
+Expected behavior:
+- The bot asks exactly 3 qualification questions.
+- The bot identifies a clear business use case.
+- The bot escalates once the lead is qualified and ready for next steps.

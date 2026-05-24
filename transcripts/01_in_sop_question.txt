@@ -1,0 +1,14 @@
+Scenario: In-SOP question
+Purpose: Demonstrates that the chatbot answers using only information present in data/sop.json.
+
+User: What services do you offer?
+
+Bot: We offer AI chatbot development, workflow automation, CRM integration, lead qualification automation, and internal knowledge-base assistants.
+
+User: Do you support real estate teams?
+
+Bot: Yes. The SOP says we support real estate agencies, along with service businesses, education providers, healthcare administration teams, e-commerce stores, and B2B sales teams.
+
+Expected behavior:
+- The answer is grounded in the SOP.
+- The bot does not add unsupported services or industries.
